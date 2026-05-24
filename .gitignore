@@ -1,0 +1,38 @@
+# 默认忽略所有内容
+*
+
+# 允许 Git 继续扫描文件夹
+!*/
+
+# 只允许提交这四个文件夹
+!classify/**
+!Net/**
+!nets/**
+!segmentation/**
+
+# 允许提交 .gitignore 本身
+!.gitignore
+
+# 排除 Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 排除日志、实验输出、缓存
+*.log
+swanlog/
+runs/
+outputs/
+checkpoints/
+models/
+data/
+datasets/
+
+# 排除环境文件和编辑器配置
+.env
+.venv/
+venv/
+env/
+.vscode/
+.DS_Store
